@@ -14,7 +14,6 @@ import { useHistory, useParams } from 'pure-react-router'
 import { useEffect, useState } from 'react'
 import { flushSync } from 'react-dom'
 
-import LogoImage from '@/assets/images/logo.png'
 import { LucideIcon } from '@/components'
 import { isDebugMode } from '@/components/debug-mode'
 import SystemMenu from '@/components/system-menu'
@@ -272,14 +271,6 @@ const MultiAppLayout = () => {
 							</div>
 						)
 					}}
-					renderCenterTitle={() => (
-						<img
-							className="w-8 h-8 inline-block"
-							src={LogoImage}
-							draggable={false}
-							alt="logo"
-						/>
-					)}
 					renderRightHeader={() => <SystemMenu />}
 				/>
 			</>
